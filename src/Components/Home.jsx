@@ -81,7 +81,7 @@ export const Home = () => {
               ></div>
             </div>
             <p className="home-text">
-            I am a passionate Software Engineer, currently working as a full time employee at Deutsche Bank.
+            Software Engineer at Microsoft | Full-Stack | AI-Driven Products | Strong DSA
             </p>
             <button className="button-85">
               <a href="https://drive.google.com/file/d/1ymHYuFhujQTfqadO37SLAkW9d9j-IDdj/view?usp=sharing" target="blank">

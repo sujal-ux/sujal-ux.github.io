@@ -17,15 +17,14 @@ export const About = () => {
                         </h2>
                         <div data-aos="fade-up" data-aos-offset="200" data-aos-easing="ease-in-sine" data-aos-duration="600">
                             <p> 
-                                Hey! I'm Sujal Modanwal, a self taught Software Engineer and Web Developer who is also passionate about 
-                                Competitive Programming and Data Structures and Algorithms. I have been developing websites since two 
-                                years. I have also solved 2000+ problems in competitive platforms, being Expert and 5 star at Codeforces 
-                                and Codechef respectively.
+                               Hi, I’m Sujal Modanwal, a Software Engineer at Microsoft with 2+ years of experience in full-stack development, 
+                               delivering scalable, reliable, and production-grade systems used in real-world environments.
                             </p>
-                            <p>    
-                                I have good code habits, pursue the clear structure, and strong logic. Moreover, I'm quick thinking, 
-                                good at learning new methods and technologies, and can proactively analyze and solve problems. Scroll down 
-                                to know more about me.
+                            <p>
+                             I design and build AI-driven solutions using modern web stacks, consistently staying aligned with the latest 
+                             advancements in AI technologies. I bring a strong foundation in Data Structures, Algorithms, and Competitive Programming
+                             (2000+ problems solved, Expert on Codeforces, 5★ on CodeChef), with a proven focus on clean architecture, performance 
+                             optimization, and high-impact engineering. 
                             </p>
                         </div>
                     </div>
