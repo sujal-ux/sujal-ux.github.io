@@ -84,7 +84,7 @@ export const Home = () => {
             Software Engineer at Microsoft | Full-Stack | AI-Driven Products | Strong DSA
             </p>
             <button className="button-85">
-              <a href="https://drive.google.com/file/d/1ymHYuFhujQTfqadO37SLAkW9d9j-IDdj/view?usp=sharing" target="blank">
+              <a href="https://drive.google.com/file/d/1fK2lTVRmBcQV5eoRLuQpjFskY2HmcWCT/view?usp=sharing" target="blank">
                 My Resume
               </a>
             </button>
